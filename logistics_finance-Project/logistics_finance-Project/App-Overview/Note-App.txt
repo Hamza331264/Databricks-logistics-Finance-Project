@@ -1,0 +1,1 @@
+N.B. : L’interface utilisateur interactive avec l’IA Genie, déployée localement sur Databricks Apps, est soumise à une limite d’utilisation de seulement 24 heures dans le cadre de la Free Edition. Par conséquent, le projet a été publié sous forme d’une première version avancée en phase de développement, en attendant son déploiement dans sa version finale ultérieurement.
