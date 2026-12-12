@@ -34,8 +34,3 @@ shipments (Bronze, 75 000) → silver_shipments → gold_logistics_kpis
 2. **Genie** : créer un Genie Space sur `gold_logistics_kpis` et `gold_supplier_scorecard`, ajouter les instructions (montants en MAD, ratios recalculés à partir des sommes).
 3. **App** : créer une app personnalisée, ajouter les ressources `sql-warehouse` (Can use) et `genie-space` (Can run), puis déployer le dossier `logistics_app`.
 4. **Droits** : donner au service principal de l'app `USE CATALOG`, `USE SCHEMA` et `SELECT` sur le schéma, et `Can run` sur le Genie Space.
-
-## Points d'attention
-- Les données sont **synthétiques** (générées par le notebook) mais calibrées pour un cas réaliste : le budget est un coût standard, l'écart s'explique par le carburant et les retards (-1,4 % en 2024, +2,0 % en 2025, +5,7 % en 2026).
-- Les tables Gold stockent des **sommes** : les ratios se recalculent toujours à partir des sommes, jamais en moyennant des moyennes.
-- Dans `app.yaml`, `UC_CATALOG` vaut `workspace` (catalogue par défaut de la Free Edition).
